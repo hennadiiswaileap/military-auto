@@ -217,7 +217,42 @@ export async function POST(request: NextRequest) {
       return NextResponse.json({ error: "Помилка сервера" }, { status: 500 });
     }
 
-    // 2. Client confirmation — best-effort, don't block form success
+    // 2. Airtable — best-effort, don't block form success
+    try {
+      const atRes = await fetch(
+        `https://api.airtable.com/v0/apptTNnJxAjmlKWxf/Table%201`,
+        {
+          method: "POST",
+          headers: {
+            Authorization: `Bearer ${process.env.AIRTABLE_TOKEN}`,
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify({
+            records: [
+              {
+                fields: {
+                  Name: name,
+                  Phone: phone,
+                  Email: email,
+                  Message: message ?? "",
+                  Notes: timestamp,
+                },
+              },
+            ],
+          }),
+        }
+      );
+      if (!atRes.ok) {
+        const err = await atRes.text();
+        console.error("✗ Airtable FAILED:", err);
+      } else {
+        console.log("✓ Airtable record created");
+      }
+    } catch (err) {
+      console.error("✗ Airtable FAILED:", err);
+    }
+
+    // 3. Client confirmation — best-effort, don't block form success
     try {
       const info = await transporter.sendMail({
         from: FROM,
