@@ -72,7 +72,7 @@ function CarCard({ car, index }: { car: (typeof cars)[0]; index: number }) {
         />
         <Image
           src={car.photo}
-          alt={`${car.make} ${car.model} ${car.year} — пригін зі США в Україну`}
+          alt={`${car.make} ${car.model} ${car.year} — пригін з США в Україну`}
           fill
           className="object-cover transition-transform duration-500"
           style={{ transform: hovered ? "scale(1.04)" : "scale(1)" }}

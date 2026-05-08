@@ -25,7 +25,7 @@ function Logo({ size = "md" }: { size?: "sm" | "md" }) {
   const w = size === "sm" ? 165 : 210;
   return (
     <a href="#" className="flex items-center select-none">
-      <Image src="/logo.svg" alt="Логотип Military Auto — пригін авто зі США" width={w} height={h} priority />
+      <Image src="/logo.svg" alt="Логотип Military Auto — пригін авто з США" width={w} height={h} priority />
     </a>
   );
 }
@@ -195,7 +195,7 @@ export default function Header() {
 
               {/* Panel footer */}
               <div className="px-6 py-5" style={{ borderTop: "1px solid #1A1A1A" }}>
-                <p className="text-xs text-[#555]">Пригон авто зі США в Україну</p>
+                <p className="text-xs text-[#555]">Пригон авто з США в Україну</p>
                 <p className="text-xs text-[#333] mt-0.5">Київ, Україна</p>
               </div>
             </motion.div>

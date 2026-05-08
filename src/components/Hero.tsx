@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from "react";
 import { motion } from "framer-motion";
 
-const words = ["Підбір", "та", "доставка", "авто", "зі", "США", "під", "ключ"];
+const words = ["Підбір", "та", "доставка", "авто", "з", "США", "під", "ключ"];
 
 function DotGrid({ mouseX, mouseY }: { mouseX: number; mouseY: number }) {
   return (
@@ -61,7 +61,7 @@ export default function Hero() {
           style={{ background: "rgba(124,181,24,0.05)" }}
         >
           <span className="w-1.5 h-1.5 rounded-full bg-[#7CB518] animate-pulse" />
-          Пригон авто зі США в Україну · 6 років досвіду
+          Пригон авто з США в Україну · 6 років досвіду
         </motion.div>
 
         {/* H1 */}
@@ -90,7 +90,7 @@ export default function Hero() {
           transition={{ delay: 0.85, duration: 0.5 }}
           className="text-[#A0A0A0] text-base sm:text-lg md:text-xl max-w-2xl mx-auto mb-10 leading-relaxed"
         >
-          Підбираємо, викуповуємо та доставляємо авто зі США.{" "}
+          Підбираємо, викуповуємо та доставляємо авто з США.{" "}
           <span className="text-white font-medium">Економія до 20%</span> порівняно з
           локальним ринком. 6 років досвіду на міжнародному ринку.
         </motion.p>

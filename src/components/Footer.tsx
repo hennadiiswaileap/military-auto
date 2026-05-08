@@ -41,10 +41,10 @@ export default function Footer() {
         <div className="flex flex-col md:flex-row items-start md:items-center justify-between gap-8">
           <div>
             <a href="#" className="flex items-center select-none mb-3">
-              <Image src="/logo.svg" alt="Логотип Military Auto — пригін авто зі США" width={240} height={82} className="w-[240px] md:w-[190px] h-auto" />
+              <Image src="/logo.svg" alt="Логотип Military Auto — пригін авто з США" width={240} height={82} className="w-[240px] md:w-[190px] h-auto" />
             </a>
             <p className="text-[#555] text-xs max-w-xs leading-relaxed">
-              Підбір та доставка автомобілів зі США в Україну. 6 років досвіду, 1000+ авто.
+              Підбір та доставка автомобілів з США в Україну. 6 років досвіду, 1000+ авто.
             </p>
           </div>
 
@@ -73,7 +73,7 @@ export default function Footer() {
         <div className="mt-10 pt-6 flex flex-col sm:flex-row items-center justify-between gap-2"
           style={{ borderTop: "1px solid #161616" }}>
           <p className="text-[#555] text-xs">© 2026 Military Auto. Всі права захищені.</p>
-          <p className="text-[#333] text-xs">Пригон авто зі США в Україну</p>
+          <p className="text-[#333] text-xs">Пригон авто з США в Україну</p>
         </div>
       </div>
     </footer>
